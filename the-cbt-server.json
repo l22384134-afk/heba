@@ -1,0 +1,18 @@
+[       
+    {
+  "logo": "test-gray",
+    "color": "C0C0C0",
+    "id": 204,
+    "name": "Тестовый",
+    "firstname": "Тестовый",
+    "secondname": "Тестовый",
+    "ip": "83.19.40.50",
+    "port": "7777",
+    "key": "1424",
+    "maxonline": "1000",
+    "online": "999",
+    "status": "test-public",
+    "url": "83.19.40.50",
+    "x2": "false"
+    }
+]
