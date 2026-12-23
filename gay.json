@@ -1,0 +1,18 @@
+[       
+    {
+  "logo": "blue",
+    "color": "ffffff",
+    "id": 200,
+    "name": "d-games",
+    "firstname": "d-games",
+    "secondname": "d-games",
+    "ip": "83.19.40.50",
+    "port": "7777",
+    "key": "1424",
+    "maxonline": "1000",
+    "online": "0",
+    "status": "public",
+    "url": "83.19.40.50",
+    "x2": "false"
+    }
+]
